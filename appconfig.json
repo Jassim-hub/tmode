@@ -1,6 +1,6 @@
 {
   "trailer_mode": {
-    "enabled": true,
+    "enabled": false,
     "app_version": "16.9.0"
   }
 }
